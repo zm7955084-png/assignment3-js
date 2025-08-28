@@ -1,0 +1,28 @@
+body{
+    display: block;
+    margin: 8px;
+}
+div {
+    display: block;
+    text-align: center;
+}
+h1 {
+    font-size: 80px;
+    font-family: impact;
+    display: block;
+    font-weight: bold;
+}
+p {
+    font-size: 35px;
+    display: block;
+}
+button {
+    width: 250px;
+    height:80px;
+    background-color: blue;
+    color: white;
+}
+button:hover {
+    background-color: #46a932;
+    color: white;
+}
